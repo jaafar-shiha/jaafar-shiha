@@ -2,9 +2,10 @@
 
 **Software Engineer (Mobile & Product Growth)** · Leipzig, Germany 🇩🇪
 
-I build and maintain production apps for Android and iOS, with a focus on reliability,
-clean architecture and the analytics that show whether a feature works. 5+ years of
-mobile work — mainly Flutter, plus React Native, Ionic and Swift/SwiftUI.
+I lead and maintain mobile products for Android and iOS, owning them end to end with
+a focus on scalability, reliability, clean architecture and analytics. 6+ years building
+apps across e-commerce, retail and payments, with 4M+ downloads. Mainly Flutter,
+plus React Native, Ionic and Swift/SwiftUI.
 
 ## 🏆 Highlights
 - **Stability:** improved app stability and raised the Google Play rating from 3.5 to 4.3
